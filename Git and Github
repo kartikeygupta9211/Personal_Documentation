@@ -1,0 +1,12 @@
+Rolling back to version 1.0 is super painful now because there is no centralized mechanism, not scalable for large teams, no audit tracking, not scalable for large teams
+with VCS there will be a special database called Repository and developers
+Instead of pushing the code directly to the application server, will push the code to this repository
+and the code will be deployed from this repository to the application server
+
+fetch the code from this repository and then modify it, have a new version and then
+Git & GitHub push this new version, version 2.0 to this repository.
+
+WHy Git ?
+Because it is distributed, version control systems that are two different kinds centralized version control
+system and distributed version control system.
+
